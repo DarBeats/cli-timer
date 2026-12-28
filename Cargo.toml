@@ -5,3 +5,7 @@ edition = "2024"
 
 [dependencies]
 ctrlc = "3.5.4"
+
+[[bin]]
+name = "timer"
+path = "src/main.rs"
