@@ -1,3 +1,4 @@
+mod countdown;
 mod duration;
 
 fn main() {
@@ -13,5 +14,5 @@ fn main() {
             std::process::exit(1)
         }
     };
-    println!("Duration = {duration:?}");
+    countdown::run_countdown(duration);
 }
